@@ -1,0 +1,42 @@
+[
+    {
+      "id": 1,
+      "title": "Complete project setup",
+      "description": "Initialize repo and install dependencies",
+      "status": "completed",
+      "priority": "high",
+      "dueDate": "2026-04-20"
+    },
+    {
+      "id": 2,
+      "title": "Design homepage UI",
+      "description": "Create wireframe and mockup",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-04-22"
+    },
+    {
+      "id": 3,
+      "title": "Implement authentication",
+      "description": "Add login and signup functionality",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-04-25"
+    },
+    {
+      "id": 4,
+      "title": "Fix bugs",
+      "description": "Resolve reported issues from testing",
+      "status": "pending",
+      "priority": "low",
+      "dueDate": "2026-04-28"
+    },
+    {
+      "id": 5,
+      "title": "Deploy application",
+      "description": "Deploy app to production server",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-04-30"
+    }
+  ]
